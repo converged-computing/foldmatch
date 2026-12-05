@@ -1,0 +1,76 @@
+{
+ "graph": "flux-4.json",
+ "workload": "mixed",
+ "jobs": 2636,
+ "vertices": 162000,
+ "placed": 2179,
+ "engines": {
+  "foldmatch": {
+   "median_us": 22.439,
+   "p95_us": 137.549,
+   "max_us": 715.305,
+   "total_ms": 110.978073,
+   "load_seconds": 0.457204383
+  },
+  "sqlite": {
+   "median_us": 49.627,
+   "p95_us": 175.892,
+   "max_us": 5524.992,
+   "total_ms": 192.208603,
+   "load_seconds": 1.6069857580005191,
+   "placed": 2179,
+   "same_answer": 2636,
+   "same_vertices": 2179,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "duckdb": {
+   "median_us": 3151.234,
+   "p95_us": 6143.054,
+   "max_us": 252175.913,
+   "total_ms": 9639.338905,
+   "load_seconds": 48.46257742000307,
+   "placed": 2179,
+   "same_answer": 2636,
+   "same_vertices": 2179,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "sqlite-scan": {
+   "median_us": 27025.453,
+   "p95_us": 29524.791,
+   "max_us": 42449.731,
+   "total_ms": 71982.178513,
+   "load_seconds": 1.9547354040041682,
+   "placed": 2179,
+   "same_answer": 2636,
+   "same_vertices": 2179,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "duckdb-scan": {
+   "median_us": 5379.885,
+   "p95_us": 8885.817,
+   "max_us": 272204.087,
+   "total_ms": 15951.206593,
+   "load_seconds": 48.85258208899904,
+   "placed": 2179,
+   "same_answer": 2636,
+   "same_vertices": 2179,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "ladybug": {
+   "median_us": 52873.215,
+   "p95_us": 80504.464,
+   "max_us": 271237.183,
+   "total_ms": 120752.596149,
+   "load_seconds": 1.9054122200031998,
+   "placed": 2179,
+   "same_answer": 2636,
+   "same_vertices": 2179,
+   "unsupported": 0,
+   "timed_out": 0
+  }
+ }
+}

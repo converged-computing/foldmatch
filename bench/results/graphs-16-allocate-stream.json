@@ -1,0 +1,4052 @@
+{
+ "summary": {
+  "graph": "graphs-16",
+  "scenario": "allocate",
+  "phase": "stream",
+  "jobs": 200,
+  "vertices": 115196,
+  "distinct_nodes": 209,
+  "distinct_nodes_after": 2271,
+  "timeline_moments": 2,
+  "fluxion_verdicts": {
+   "allocated": 166,
+   "unsatisfiable": 9,
+   "busy": 25
+  },
+  "fold_verdicts": {
+   "allocated": 166,
+   "unsatisfiable": 9,
+   "busy": 25
+  },
+  "differ": [],
+  "fluxion": {
+   "median_us": 375.0,
+   "p95_us": 47235.0,
+   "max_us": 81530.0,
+   "total_ms": 1070.396997,
+   "load_seconds": 2.05512,
+   "rss_mb": 747.6875
+  },
+  "fold_cold": {
+   "median_us": 36.91,
+   "p95_us": 100.583,
+   "max_us": 206.836,
+   "total_ms": 8.688161,
+   "load_seconds": 0.463378165,
+   "rss_mb": 144.96484375,
+   "heap_mb": 3.9201507568359375
+  },
+  "fold_warm": {
+   "median_us": 11.251,
+   "p95_us": 13.556,
+   "max_us": 15.289,
+   "total_ms": 2.297464
+  }
+ },
+ "fluxion": [
+  {
+   "job": "t001-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 499000
+  },
+  {
+   "job": "t002-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 402000
+  },
+  {
+   "job": "t003-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 3341000
+  },
+  {
+   "job": "t004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 242000
+  },
+  {
+   "job": "t005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 180000
+  },
+  {
+   "job": "t006-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 78557000
+  },
+  {
+   "job": "t007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 817000
+  },
+  {
+   "job": "t008-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 250000
+  },
+  {
+   "job": "t009-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 638000
+  },
+  {
+   "job": "t010-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 363000
+  },
+  {
+   "job": "t011-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 186000
+  },
+  {
+   "job": "t012-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 549000
+  },
+  {
+   "job": "t013-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 190000
+  },
+  {
+   "job": "t014-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 277000
+  },
+  {
+   "job": "t015-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 246000
+  },
+  {
+   "job": "t016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 202000
+  },
+  {
+   "job": "t017-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 901000
+  },
+  {
+   "job": "t018-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 365000
+  },
+  {
+   "job": "t019-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 403000
+  },
+  {
+   "job": "t020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 392000
+  },
+  {
+   "job": "t021-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 295000
+  },
+  {
+   "job": "t022-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 78086000
+  },
+  {
+   "job": "t023-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 81530000
+  },
+  {
+   "job": "t024-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 535000
+  },
+  {
+   "job": "t025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 333000
+  },
+  {
+   "job": "t026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 341000
+  },
+  {
+   "job": "t027-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 275000
+  },
+  {
+   "job": "t028-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 324000
+  },
+  {
+   "job": "t029-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 181000
+  },
+  {
+   "job": "t030-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1539000
+  },
+  {
+   "job": "t031-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 267000
+  },
+  {
+   "job": "t032-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 248000
+  },
+  {
+   "job": "t033-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 235000
+  },
+  {
+   "job": "t034-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 408000
+  },
+  {
+   "job": "t035-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 438000
+  },
+  {
+   "job": "t036-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 177000
+  },
+  {
+   "job": "t037-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 417000
+  },
+  {
+   "job": "t038-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 173000
+  },
+  {
+   "job": "t039-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 708000
+  },
+  {
+   "job": "t040-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1026000
+  },
+  {
+   "job": "t041-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 300000
+  },
+  {
+   "job": "t042-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 182000
+  },
+  {
+   "job": "t043-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 304000
+  },
+  {
+   "job": "t044-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 540000
+  },
+  {
+   "job": "t045-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 300000
+  },
+  {
+   "job": "t046-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1338000
+  },
+  {
+   "job": "t047-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 218000
+  },
+  {
+   "job": "t048-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 196000
+  },
+  {
+   "job": "t049-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 597000
+  },
+  {
+   "job": "t050-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 216000
+  },
+  {
+   "job": "t051-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 77704000
+  },
+  {
+   "job": "t052-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1459000
+  },
+  {
+   "job": "t053-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1458000
+  },
+  {
+   "job": "t054-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 299000
+  },
+  {
+   "job": "t055-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 301000
+  },
+  {
+   "job": "t056-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1183000
+  },
+  {
+   "job": "t057-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 262000
+  },
+  {
+   "job": "t058-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 213000
+  },
+  {
+   "job": "t059-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 989000
+  },
+  {
+   "job": "t060-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 247000
+  },
+  {
+   "job": "t061-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 32863000
+  },
+  {
+   "job": "t062-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 477000
+  },
+  {
+   "job": "t063-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 189000
+  },
+  {
+   "job": "t064-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 327000
+  },
+  {
+   "job": "t065-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1955000
+  },
+  {
+   "job": "t066-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1217000
+  },
+  {
+   "job": "t067-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38994000
+  },
+  {
+   "job": "t068-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 488999
+  },
+  {
+   "job": "t069-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 472000
+  },
+  {
+   "job": "t070-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 329000
+  },
+  {
+   "job": "t071-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 762000
+  },
+  {
+   "job": "t072-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 262000
+  },
+  {
+   "job": "t073-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 419000
+  },
+  {
+   "job": "t074-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 2170000
+  },
+  {
+   "job": "t075-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1774000
+  },
+  {
+   "job": "t076-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 76739000
+  },
+  {
+   "job": "t077-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 583000
+  },
+  {
+   "job": "t078-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 304000
+  },
+  {
+   "job": "t079-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 304000
+  },
+  {
+   "job": "t080-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 228000
+  },
+  {
+   "job": "t081-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1449000
+  },
+  {
+   "job": "t082-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 177000
+  },
+  {
+   "job": "t083-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 225000
+  },
+  {
+   "job": "t084-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 166000
+  },
+  {
+   "job": "t085-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 297000
+  },
+  {
+   "job": "t086-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 174000
+  },
+  {
+   "job": "t087-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 2164000
+  },
+  {
+   "job": "t088-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 701000
+  },
+  {
+   "job": "t089-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 77859000
+  },
+  {
+   "job": "t090-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1727000
+  },
+  {
+   "job": "t091-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 405000
+  },
+  {
+   "job": "t092-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 261000
+  },
+  {
+   "job": "t093-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 256000
+  },
+  {
+   "job": "t094-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 184000
+  },
+  {
+   "job": "t095-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 312000
+  },
+  {
+   "job": "t096-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 46230000
+  },
+  {
+   "job": "t097-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 281000
+  },
+  {
+   "job": "t098-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 375000
+  },
+  {
+   "job": "t099-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 203000
+  },
+  {
+   "job": "t100-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 256000
+  },
+  {
+   "job": "t101-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 269000
+  },
+  {
+   "job": "t102-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 193000
+  },
+  {
+   "job": "t103-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 209000
+  },
+  {
+   "job": "t104-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 216000
+  },
+  {
+   "job": "t105-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 164000
+  },
+  {
+   "job": "t106-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 227000
+  },
+  {
+   "job": "t107-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 158000
+  },
+  {
+   "job": "t108-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 200000
+  },
+  {
+   "job": "t109-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1567000
+  },
+  {
+   "job": "t110-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 219000
+  },
+  {
+   "job": "t111-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 186000
+  },
+  {
+   "job": "t112-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 76672000
+  },
+  {
+   "job": "t113-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 2353000
+  },
+  {
+   "job": "t114-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 360000
+  },
+  {
+   "job": "t115-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 307000
+  },
+  {
+   "job": "t116-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 220000
+  },
+  {
+   "job": "t117-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1746000
+  },
+  {
+   "job": "t118-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 257999
+  },
+  {
+   "job": "t119-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 414000
+  },
+  {
+   "job": "t120-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 257999
+  },
+  {
+   "job": "t121-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 216000
+  },
+  {
+   "job": "t122-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 553000
+  },
+  {
+   "job": "t123-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 2495000
+  },
+  {
+   "job": "t124-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1276000
+  },
+  {
+   "job": "t125-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 226000
+  },
+  {
+   "job": "t126-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 236000
+  },
+  {
+   "job": "t127-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 802000
+  },
+  {
+   "job": "t128-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 430000
+  },
+  {
+   "job": "t129-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 984000
+  },
+  {
+   "job": "t130-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 175000
+  },
+  {
+   "job": "t131-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 371000
+  },
+  {
+   "job": "t132-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 222000
+  },
+  {
+   "job": "t133-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 47235000
+  },
+  {
+   "job": "t134-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 542000
+  },
+  {
+   "job": "t135-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 439000
+  },
+  {
+   "job": "t136-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 370000
+  },
+  {
+   "job": "t137-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 300000
+  },
+  {
+   "job": "t138-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 345000
+  },
+  {
+   "job": "t139-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 235000
+  },
+  {
+   "job": "t140-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 335000
+  },
+  {
+   "job": "t141-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 314000
+  },
+  {
+   "job": "t142-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 235000
+  },
+  {
+   "job": "t143-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 319000
+  },
+  {
+   "job": "t144-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 281000
+  },
+  {
+   "job": "t145-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 262000
+  },
+  {
+   "job": "t146-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1615000
+  },
+  {
+   "job": "t147-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 327000
+  },
+  {
+   "job": "t148-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 236000
+  },
+  {
+   "job": "t149-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 317000
+  },
+  {
+   "job": "t150-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1250000
+  },
+  {
+   "job": "t151-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 320000
+  },
+  {
+   "job": "t152-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 539000
+  },
+  {
+   "job": "t153-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 334000
+  },
+  {
+   "job": "t154-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 276000
+  },
+  {
+   "job": "t155-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 241000
+  },
+  {
+   "job": "t156-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1094000
+  },
+  {
+   "job": "t157-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 300000
+  },
+  {
+   "job": "t158-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 295000
+  },
+  {
+   "job": "t159-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 349000
+  },
+  {
+   "job": "t160-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 346000
+  },
+  {
+   "job": "t161-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 340000
+  },
+  {
+   "job": "t162-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 477000
+  },
+  {
+   "job": "t163-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 371000
+  },
+  {
+   "job": "t164-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 379000
+  },
+  {
+   "job": "t165-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 385000
+  },
+  {
+   "job": "t166-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 75980000
+  },
+  {
+   "job": "t167-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 957000
+  },
+  {
+   "job": "t168-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 579000
+  },
+  {
+   "job": "t169-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 573000
+  },
+  {
+   "job": "t170-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 466000
+  },
+  {
+   "job": "t171-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 395000
+  },
+  {
+   "job": "t172-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 2194000
+  },
+  {
+   "job": "t173-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1157000
+  },
+  {
+   "job": "t174-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 455000
+  },
+  {
+   "job": "t175-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 5490000
+  },
+  {
+   "job": "t176-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 384000
+  },
+  {
+   "job": "t177-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 167000
+  },
+  {
+   "job": "t178-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 77987000
+  },
+  {
+   "job": "t179-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 975000
+  },
+  {
+   "job": "t180-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 531000
+  },
+  {
+   "job": "t181-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 766000
+  },
+  {
+   "job": "t182-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 780000
+  },
+  {
+   "job": "t183-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 469000
+  },
+  {
+   "job": "t184-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 45001000
+  },
+  {
+   "job": "t185-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 889000
+  },
+  {
+   "job": "t186-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 218000
+  },
+  {
+   "job": "t187-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 586000
+  },
+  {
+   "job": "t188-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 182000
+  },
+  {
+   "job": "t189-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 447000
+  },
+  {
+   "job": "t190-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 476000
+  },
+  {
+   "job": "t191-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 395000
+  },
+  {
+   "job": "t192-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 3069000
+  },
+  {
+   "job": "t193-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 450000
+  },
+  {
+   "job": "t194-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 322000
+  },
+  {
+   "job": "t195-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1242000
+  },
+  {
+   "job": "t196-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 477000
+  },
+  {
+   "job": "t197-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 575000
+  },
+  {
+   "job": "t198-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 1494000
+  },
+  {
+   "job": "t199-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 44648000
+  },
+  {
+   "job": "t200-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 5035000
+  }
+ ],
+ "fold": [
+  {
+   "job": "t001-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 189493,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t002-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 50046,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t003-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 76246,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 96915,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 81666,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t006-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 37562,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 126392,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t008-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 52851,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t009-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 85984,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t010-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 54455,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t011-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 47030,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t012-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37762,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t013-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 62009,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t014-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40207,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t015-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35207,
+   "resource_set_bytes": 1599
+  },
+  {
+   "job": "t016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 84392,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "t017-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41499,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t018-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41339,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t019-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 25699,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27282,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t021-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 60245,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t022-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 26882,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t023-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 13205,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t024-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 30469,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33434,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27552,
+   "resource_set_bytes": 3216
+  },
+  {
+   "job": "t027-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27593,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t028-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27363,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t029-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27913,
+   "resource_set_bytes": 174
+  },
+  {
+   "job": "t030-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27082,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t031-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27001,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t032-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 24577,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t033-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 25318,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t034-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43203,
+   "resource_set_bytes": 6414
+  },
+  {
+   "job": "t035-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38534,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t036-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 61477,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t037-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 73370,
+   "resource_set_bytes": 6424
+  },
+  {
+   "job": "t038-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 68832,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t039-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43924,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t040-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 62119,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "t041-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34266,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t042-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37932,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t043-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42351,
+   "resource_set_bytes": 3214
+  },
+  {
+   "job": "t044-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39966,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t045-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42391,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t046-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34235,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "t047-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40497,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t048-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43504,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t049-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 48423,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t050-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35007,
+   "resource_set_bytes": 812
+  },
+  {
+   "job": "t051-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 22904,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t052-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 57309,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t053-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 31750,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t054-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 25719,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t055-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 30248,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t056-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27232,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t057-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 25689,
+   "resource_set_bytes": 812
+  },
+  {
+   "job": "t058-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 23065,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t059-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27372,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t060-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27032,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t061-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40167,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t062-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 100583,
+   "resource_set_bytes": 1540
+  },
+  {
+   "job": "t063-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27192,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t064-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26010,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t065-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33354,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t066-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43884,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t067-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26190,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t068-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 28415,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t069-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34025,
+   "resource_set_bytes": 6306
+  },
+  {
+   "job": "t070-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26200,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t071-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43263,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t072-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34807,
+   "resource_set_bytes": 906
+  },
+  {
+   "job": "t073-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26520,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t074-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 25128,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t075-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 26911,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t076-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 21932,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t077-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 29938,
+   "resource_set_bytes": 877
+  },
+  {
+   "job": "t078-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26180,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t079-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26290,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t080-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 25499,
+   "resource_set_bytes": 786
+  },
+  {
+   "job": "t081-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 16161,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t082-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 26190,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t083-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 27082,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t084-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 20870,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t085-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 29987,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t086-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37532,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t087-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 15730,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t088-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 14487,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t089-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 15119,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t090-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 14107,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t091-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 22703,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t092-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 22844,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t093-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 91746,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t094-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 74783,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t095-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 160337,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t096-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 120380,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t097-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 47862,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t098-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 112595,
+   "resource_set_bytes": 3171
+  },
+  {
+   "job": "t099-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 110261,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t100-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45877,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t101-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 109440,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t102-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 84041,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t103-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 71056,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t104-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 67780,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t105-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 58181,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t106-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 61027,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t107-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 206836,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t108-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 50507,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t109-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 25639,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t110-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45096,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t111-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38023,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t112-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 24527,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t113-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 47581,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t114-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45047,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t115-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 67108,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t116-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39055,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t117-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 24787,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t118-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 112334,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t119-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 48542,
+   "resource_set_bytes": 6396
+  },
+  {
+   "job": "t120-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40597,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t121-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41299,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t122-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41138,
+   "resource_set_bytes": 5898
+  },
+  {
+   "job": "t123-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 24678,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t124-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 19527,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t125-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 50948,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t126-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36389,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t127-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 21221,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t128-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 53663,
+   "resource_set_bytes": 6288
+  },
+  {
+   "job": "t129-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 26651,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t130-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 47801,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t131-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 54755,
+   "resource_set_bytes": 3171
+  },
+  {
+   "job": "t132-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43243,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t133-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 28204,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t134-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 89782,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t135-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 63632,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t136-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42772,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t137-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33394,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t138-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38474,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t139-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36910,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t140-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33694,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t141-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35408,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t142-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42732,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t143-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37762,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t144-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43163,
+   "resource_set_bytes": 2920
+  },
+  {
+   "job": "t145-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34977,
+   "resource_set_bytes": 786
+  },
+  {
+   "job": "t146-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 21852,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t147-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36580,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t148-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34947,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t149-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 32923,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t150-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 19056,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t151-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41390,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t152-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40768,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t153-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35778,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t154-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33795,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t155-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34867,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t156-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 20249,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t157-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 62289,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t158-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33584,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t159-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 32021,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t160-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37823,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t161-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38022,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t162-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45837,
+   "resource_set_bytes": 6378
+  },
+  {
+   "job": "t163-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 44265,
+   "resource_set_bytes": 3216
+  },
+  {
+   "job": "t164-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36760,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t165-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33935,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t166-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 26240,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t167-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38444,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t168-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33173,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t169-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34496,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t170-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35258,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "t171-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36219,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t172-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 23495,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t173-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 21141,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t174-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38554,
+   "resource_set_bytes": 898
+  },
+  {
+   "job": "t175-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 37682,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t176-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39506,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t177-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42722,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t178-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 20780,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t179-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38774,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t180-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42311,
+   "resource_set_bytes": 5963
+  },
+  {
+   "job": "t181-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45868,
+   "resource_set_bytes": 6392
+  },
+  {
+   "job": "t182-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40658,
+   "resource_set_bytes": 6410
+  },
+  {
+   "job": "t183-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39806,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t184-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 24176,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t185-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35428,
+   "resource_set_bytes": 1606
+  },
+  {
+   "job": "t186-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36840,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t187-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33124,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t188-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 31701,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t189-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 44234,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t190-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 50326,
+   "resource_set_bytes": 1616
+  },
+  {
+   "job": "t191-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35769,
+   "resource_set_bytes": 1616
+  },
+  {
+   "job": "t192-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 26260,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t193-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 51789,
+   "resource_set_bytes": 906
+  },
+  {
+   "job": "t194-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38613,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t195-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 22272,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t196-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35537,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t197-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35608,
+   "resource_set_bytes": 6306
+  },
+  {
+   "job": "t198-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 25559,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t199-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 20980,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t200-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38494,
+   "resource_set_bytes": 878
+  }
+ ],
+ "fold_warm": [
+  {
+   "job": "t001-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 15289,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t002-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13005,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t003-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11753,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11131,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10129,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t006-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10840,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13386,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t008-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10570,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t009-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12324,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t010-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12444,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t011-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 9999,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t012-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12414,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t013-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11292,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t014-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12053,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t015-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11322,
+   "resource_set_bytes": 1599
+  },
+  {
+   "job": "t016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11773,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "t017-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11942,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t018-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13626,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t019-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13756,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12173,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t021-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11352,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t022-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10971,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t023-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 11432,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t024-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11963,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10770,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11643,
+   "resource_set_bytes": 3216
+  },
+  {
+   "job": "t027-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11422,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t028-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12554,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t029-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10521,
+   "resource_set_bytes": 174
+  },
+  {
+   "job": "t030-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12895,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t031-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11442,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t032-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11552,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t033-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11271,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t034-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13956,
+   "resource_set_bytes": 6414
+  },
+  {
+   "job": "t035-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 14277,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t036-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10921,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t037-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13876,
+   "resource_set_bytes": 6424
+  },
+  {
+   "job": "t038-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10811,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t039-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13365,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t040-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11803,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "t041-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11091,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t042-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10661,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t043-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13045,
+   "resource_set_bytes": 3214
+  },
+  {
+   "job": "t044-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12785,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t045-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11963,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t046-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11742,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "t047-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11162,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t048-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10991,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t049-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13165,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t050-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10821,
+   "resource_set_bytes": 812
+  },
+  {
+   "job": "t051-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10490,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t052-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12143,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t053-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12494,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "t054-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10761,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t055-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12023,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t056-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11632,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t057-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10661,
+   "resource_set_bytes": 812
+  },
+  {
+   "job": "t058-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10760,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t059-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12093,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t060-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10981,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t061-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12053,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t062-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11653,
+   "resource_set_bytes": 1540
+  },
+  {
+   "job": "t063-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11041,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t064-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11983,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t065-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11432,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "t066-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12704,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "t067-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11532,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t068-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12884,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t069-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13535,
+   "resource_set_bytes": 6306
+  },
+  {
+   "job": "t070-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11111,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t071-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13395,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t072-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12134,
+   "resource_set_bytes": 906
+  },
+  {
+   "job": "t073-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13526,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "t074-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11021,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t075-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11372,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t076-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10901,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t077-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12164,
+   "resource_set_bytes": 877
+  },
+  {
+   "job": "t078-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12233,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t079-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11151,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t080-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10751,
+   "resource_set_bytes": 786
+  },
+  {
+   "job": "t081-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10961,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t082-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11271,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t083-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11673,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t084-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10680,
+   "resource_set_bytes": 170
+  },
+  {
+   "job": "t085-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11823,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t086-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10380,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t087-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11011,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t088-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10721,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t089-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10630,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t090-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10751,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t091-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10931,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t092-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10961,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t093-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10821,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t094-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10219,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t095-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11703,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t096-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11251,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t097-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10981,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t098-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11643,
+   "resource_set_bytes": 3171
+  },
+  {
+   "job": "t099-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10159,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t100-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11693,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t101-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11191,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t102-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11141,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t103-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10771,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t104-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11342,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t105-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10660,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "t106-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11031,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t107-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10910,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t108-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11573,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t109-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10901,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t110-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11071,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t111-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10450,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t112-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10761,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t113-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10730,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t114-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11693,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t115-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10570,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t116-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11202,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t117-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10790,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t118-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11292,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t119-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13717,
+   "resource_set_bytes": 6396
+  },
+  {
+   "job": "t120-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11362,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t121-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11051,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t122-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13265,
+   "resource_set_bytes": 5898
+  },
+  {
+   "job": "t123-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11011,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t124-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10830,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t125-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11191,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t126-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10971,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t127-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10761,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t128-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13556,
+   "resource_set_bytes": 6288
+  },
+  {
+   "job": "t129-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10730,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t130-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10611,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t131-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12213,
+   "resource_set_bytes": 3171
+  },
+  {
+   "job": "t132-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11001,
+   "resource_set_bytes": 1496
+  },
+  {
+   "job": "t133-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11212,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t134-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11622,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t135-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12113,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t136-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12364,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t137-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10971,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t138-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10891,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t139-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10991,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "t140-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10781,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t141-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12043,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t142-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10500,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t143-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11602,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t144-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11382,
+   "resource_set_bytes": 2920
+  },
+  {
+   "job": "t145-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10500,
+   "resource_set_bytes": 786
+  },
+  {
+   "job": "t146-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10610,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t147-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11232,
+   "resource_set_bytes": 1572
+  },
+  {
+   "job": "t148-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10550,
+   "resource_set_bytes": 434
+  },
+  {
+   "job": "t149-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10931,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t150-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10380,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t151-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11672,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "t152-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13626,
+   "resource_set_bytes": 6360
+  },
+  {
+   "job": "t153-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11783,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t154-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10440,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "t155-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10751,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "t156-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10710,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t157-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10740,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t158-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10900,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t159-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11091,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t160-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11462,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t161-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10771,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t162-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13025,
+   "resource_set_bytes": 6378
+  },
+  {
+   "job": "t163-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11482,
+   "resource_set_bytes": 3216
+  },
+  {
+   "job": "t164-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11321,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t165-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10851,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t166-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10760,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t167-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11732,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t168-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11602,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "t169-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11331,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "t170-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12434,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "t171-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11162,
+   "resource_set_bytes": 1608
+  },
+  {
+   "job": "t172-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10630,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t173-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10740,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t174-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11281,
+   "resource_set_bytes": 898
+  },
+  {
+   "job": "t175-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12123,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "t176-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10510,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t177-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10230,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t178-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10731,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t179-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12333,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "t180-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12795,
+   "resource_set_bytes": 5963
+  },
+  {
+   "job": "t181-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13515,
+   "resource_set_bytes": 6392
+  },
+  {
+   "job": "t182-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13627,
+   "resource_set_bytes": 6410
+  },
+  {
+   "job": "t183-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10660,
+   "resource_set_bytes": 1530
+  },
+  {
+   "job": "t184-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10490,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t185-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10771,
+   "resource_set_bytes": 1606
+  },
+  {
+   "job": "t186-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 9909,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t187-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10400,
+   "resource_set_bytes": 804
+  },
+  {
+   "job": "t188-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10500,
+   "resource_set_bytes": 166
+  },
+  {
+   "job": "t189-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11262,
+   "resource_set_bytes": 2996
+  },
+  {
+   "job": "t190-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11422,
+   "resource_set_bytes": 1616
+  },
+  {
+   "job": "t191-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 10780,
+   "resource_set_bytes": 1616
+  },
+  {
+   "job": "t192-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10610,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t193-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11322,
+   "resource_set_bytes": 906
+  },
+  {
+   "job": "t194-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11391,
+   "resource_set_bytes": 2986
+  },
+  {
+   "job": "t195-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10840,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t196-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11442,
+   "resource_set_bytes": 3144
+  },
+  {
+   "job": "t197-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12474,
+   "resource_set_bytes": 6306
+  },
+  {
+   "job": "t198-gpu",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 10581,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t199-memory",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 11041,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "t200-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12063,
+   "resource_set_bytes": 878
+  }
+ ]
+}

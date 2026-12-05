@@ -1,0 +1,61 @@
+[
+ {
+  "graph": "flux-16.json",
+  "workload": "mixed",
+  "jobs": 2636,
+  "vertices": 566404,
+  "distinct_nodes": 164,
+  "distinct_nodes_after": 14191,
+  "timeline_moments": 146,
+  "verdicts": {
+   "allocated": 2405,
+   "unsatisfiable": 141,
+   "reserved": 90
+  },
+  "fold_cold": {
+   "median_us": 168.116,
+   "p95_us": 1029.225,
+   "max_us": 23870.961,
+   "total_ms": 1095.258898,
+   "rss_mb": 502.4765625,
+   "heap_mb": 17.71099090576172,
+   "load_seconds": 1.684269217
+  },
+  "fold_warm": {
+   "median_us": 153.36,
+   "p95_us": 821.097,
+   "max_us": 22709.081,
+   "total_ms": 834.984722
+  },
+  "fluxion": {
+   "first": {
+    "median_us": 350.0,
+    "p95_us": 835665.0,
+    "max_us": 53293507.0,
+    "total_ms": 312098.126942,
+    "rss_mb": 4198.70703125,
+    "load_seconds": 11.1335,
+    "answers_differ": 39,
+    "verdicts": {
+     "allocated": 2413,
+     "unsatisfiable": 141,
+     "reserved": 82
+    }
+   },
+   "low": {
+    "median_us": 207557.0,
+    "p95_us": 954102.0,
+    "max_us": 45893874.0,
+    "total_ms": 921512.563973,
+    "rss_mb": 4198.765625,
+    "load_seconds": 11.0689,
+    "answers_differ": 0,
+    "verdicts": {
+     "allocated": 2405,
+     "unsatisfiable": 141,
+     "reserved": 90
+    }
+   }
+  }
+ }
+]

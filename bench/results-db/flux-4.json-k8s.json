@@ -1,0 +1,64 @@
+{
+ "graph": "flux-4.json",
+ "workload": "k8s",
+ "jobs": 1636,
+ "vertices": 162000,
+ "placed": 1527,
+ "engines": {
+  "foldmatch": {
+   "median_us": 15.32,
+   "p95_us": 56.514,
+   "max_us": 295.406,
+   "total_ms": 37.256832,
+   "load_seconds": 0.463577731
+  },
+  "sqlite": {
+   "median_us": 25.05,
+   "p95_us": 87.567,
+   "max_us": 1087.505,
+   "total_ms": 62.936359,
+   "load_seconds": 1.5986596079965238,
+   "placed": 1527,
+   "same_answer": 1636,
+   "same_vertices": 1527,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "duckdb": {
+   "median_us": 3268.811,
+   "p95_us": 5373.474,
+   "max_us": 10999.291,
+   "total_ms": 5086.057392,
+   "load_seconds": 47.484478995000245,
+   "placed": 1527,
+   "same_answer": 1636,
+   "same_vertices": 1527,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "ladybug": {
+   "median_us": 75015.935,
+   "p95_us": 85395.797,
+   "max_us": 99187.458,
+   "total_ms": 82067.161525,
+   "load_seconds": 1.9291270000030636,
+   "placed": 1527,
+   "same_answer": 1636,
+   "same_vertices": 1527,
+   "unsupported": 0,
+   "timed_out": 0
+  },
+  "vf2": {
+   "median_us": 7297.333,
+   "p95_us": 5043867.882,
+   "max_us": 5073057.682,
+   "total_ms": 473350.200724,
+   "load_seconds": 1.9464843519963324,
+   "placed": 1445,
+   "same_answer": 1554,
+   "same_vertices": 391,
+   "unsupported": 0,
+   "timed_out": 82
+  }
+ }
+}

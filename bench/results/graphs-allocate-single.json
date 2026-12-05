@@ -1,0 +1,717 @@
+{
+ "summary": {
+  "graph": "graphs",
+  "scenario": "allocate",
+  "phase": "single",
+  "jobs": 33,
+  "vertices": 32828,
+  "distinct_nodes": 209,
+  "distinct_nodes_after": 390,
+  "timeline_moments": 1,
+  "fluxion_verdicts": {
+   "allocated": 22,
+   "unsatisfiable": 10,
+   "busy": 1
+  },
+  "fold_verdicts": {
+   "allocated": 22,
+   "unsatisfiable": 11
+  },
+  "differ": [
+   [
+    "s033-pdssd",
+    "busy@0",
+    "unsatisfiable@0"
+   ]
+  ],
+  "fluxion": {
+   "median_us": 319.0,
+   "p95_us": 23552.0,
+   "max_us": 24092.0,
+   "total_ms": 82.949998,
+   "load_seconds": 0.770354,
+   "rss_mb": 271.8828125
+  },
+  "fold_cold": {
+   "median_us": 36.81,
+   "p95_us": 103.959,
+   "max_us": 161.67,
+   "total_ms": 1.419539,
+   "load_seconds": 0.136712326,
+   "rss_mb": 41.96484375,
+   "heap_mb": 1.3982315063476562
+  },
+  "fold_warm": {
+   "median_us": 12.144,
+   "p95_us": 14.968,
+   "max_us": 15.159,
+   "total_ms": 0.400918
+  }
+ },
+ "fluxion": [
+  {
+   "job": "s001-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 364000
+  },
+  {
+   "job": "s002-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 189000
+  },
+  {
+   "job": "s003-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 187000
+  },
+  {
+   "job": "s004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 185000
+  },
+  {
+   "job": "s005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 259999
+  },
+  {
+   "job": "s006-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 353000
+  },
+  {
+   "job": "s007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 413000
+  },
+  {
+   "job": "s008-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 1013000
+  },
+  {
+   "job": "s009-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 285000
+  },
+  {
+   "job": "s010-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 451000
+  },
+  {
+   "job": "s011-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 394000
+  },
+  {
+   "job": "s012-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 438000
+  },
+  {
+   "job": "s013-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 284000
+  },
+  {
+   "job": "s014-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 188000
+  },
+  {
+   "job": "s015-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 225000
+  },
+  {
+   "job": "s016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 1994999
+  },
+  {
+   "job": "s017-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 22579000
+  },
+  {
+   "job": "s018-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 23552000
+  },
+  {
+   "job": "s019-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 24092000
+  },
+  {
+   "job": "s020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 542000
+  },
+  {
+   "job": "s021-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 319000
+  },
+  {
+   "job": "s022-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 307000
+  },
+  {
+   "job": "s023-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 315000
+  },
+  {
+   "job": "s024-gpu-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 1532000
+  },
+  {
+   "job": "s025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 223000
+  },
+  {
+   "job": "s026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 271000
+  },
+  {
+   "job": "s027-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 379000
+  },
+  {
+   "job": "s028-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 269000
+  },
+  {
+   "job": "s029-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 482000
+  },
+  {
+   "job": "s030-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 345000
+  },
+  {
+   "job": "s031-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 301000
+  },
+  {
+   "job": "s032-lssd",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 218000
+  },
+  {
+   "job": "s033-pdssd",
+   "verdict": "busy",
+   "at": 0,
+   "ns": 0
+  }
+ ],
+ "fold": [
+  {
+   "job": "s001-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 161670,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "s002-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 62700,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "s003-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 51628,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "s004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 42632,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "s005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39676,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "s006-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 57550,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "s007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 41880,
+   "resource_set_bytes": 8616
+  },
+  {
+   "job": "s008-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 35838,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s009-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 24617,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s010-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 36810,
+   "resource_set_bytes": 5916
+  },
+  {
+   "job": "s011-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 81045,
+   "resource_set_bytes": 8796
+  },
+  {
+   "job": "s012-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 25679,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s013-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 28465,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s014-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39886,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "s015-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45628,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "s016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 33695,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "s017-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 24848,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s018-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 30468,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s019-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 31239,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 39185,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "s021-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 45898,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "s022-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 103959,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "s023-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35959,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "s024-gpu-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 21451,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 28876,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "s026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 34807,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "s027-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 21411,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s028-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 16712,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s029-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 40027,
+   "resource_set_bytes": 876
+  },
+  {
+   "job": "s030-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 43023,
+   "resource_set_bytes": 867
+  },
+  {
+   "job": "s031-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 38534,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "s032-lssd",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 35909,
+   "resource_set_bytes": 873
+  },
+  {
+   "job": "s033-pdssd",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 17834,
+   "resource_set_bytes": 0
+  }
+ ],
+ "fold_warm": [
+  {
+   "job": "s001-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11262,
+   "resource_set_bytes": 172
+  },
+  {
+   "job": "s002-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11371,
+   "resource_set_bytes": 439
+  },
+  {
+   "job": "s003-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 11652,
+   "resource_set_bytes": 795
+  },
+  {
+   "job": "s004-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12373,
+   "resource_set_bytes": 1513
+  },
+  {
+   "job": "s005-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12985,
+   "resource_set_bytes": 2953
+  },
+  {
+   "job": "s006-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13957,
+   "resource_set_bytes": 5833
+  },
+  {
+   "job": "s007-cores",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 14968,
+   "resource_set_bytes": 8616
+  },
+  {
+   "job": "s008-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10840,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s009-cores",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10931,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s010-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13436,
+   "resource_set_bytes": 5916
+  },
+  {
+   "job": "s011-cores-2s",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 15159,
+   "resource_set_bytes": 8796
+  },
+  {
+   "job": "s012-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10570,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s013-cores-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10681,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s014-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12634,
+   "resource_set_bytes": 887
+  },
+  {
+   "job": "s015-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12705,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "s016-memory",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12414,
+   "resource_set_bytes": 878
+  },
+  {
+   "job": "s017-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10971,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s018-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 11252,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s019-memory",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10911,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s020-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12464,
+   "resource_set_bytes": 521
+  },
+  {
+   "job": "s021-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12123,
+   "resource_set_bytes": 960
+  },
+  {
+   "job": "s022-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13345,
+   "resource_set_bytes": 1844
+  },
+  {
+   "job": "s023-gpu",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 13726,
+   "resource_set_bytes": 3616
+  },
+  {
+   "job": "s024-gpu-2s",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 11282,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s025-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12123,
+   "resource_set_bytes": 1590
+  },
+  {
+   "job": "s026-nodes",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12144,
+   "resource_set_bytes": 3180
+  },
+  {
+   "job": "s027-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10290,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s028-nodes",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 10280,
+   "resource_set_bytes": 0
+  },
+  {
+   "job": "s029-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12664,
+   "resource_set_bytes": 876
+  },
+  {
+   "job": "s030-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12564,
+   "resource_set_bytes": 867
+  },
+  {
+   "job": "s031-nic",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12694,
+   "resource_set_bytes": 897
+  },
+  {
+   "job": "s032-lssd",
+   "verdict": "allocated",
+   "at": 0,
+   "ns": 12845,
+   "resource_set_bytes": 873
+  },
+  {
+   "job": "s033-pdssd",
+   "verdict": "unsatisfiable",
+   "at": 0,
+   "ns": 11302,
+   "resource_set_bytes": 0
+  }
+ ]
+}
