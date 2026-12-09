@@ -1,5 +1,7 @@
 # foldmatch
 
+[![DOI](https://zenodo.org/badge/github/1484941636.svg)](https://doi.org/10.5281/zenodo.25023417)
+
 Matches jobspecs against a resource graph by folding the graph first.
 
 A resource graph is a containment tree: site, zone, node, socket, core. Almost all of it
